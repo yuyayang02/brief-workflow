@@ -1,0 +1,10 @@
+{
+  "name": "brief",
+  "version": "0.2.0",
+  "description": "Plan Forgejo issues, implement them in Git worktrees, review changes and open pull requests with Pi.",
+  "keywords": ["pi-package", "forgejo", "git-worktree", "brief"],
+  "files": ["skills"],
+  "pi": {
+    "skills": ["./skills"]
+  }
+}
