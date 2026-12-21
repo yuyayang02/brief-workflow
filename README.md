@@ -16,17 +16,27 @@
 
 ## 安装
 
-准备 Git 和外部 Forgejo CLI `fj`。在目标仓库中配置名为 `forgejo` 的 Git 远端，拉取和推送地址都应指向同一个 Forgejo 仓库。若尚未配置，运行 `git remote add forgejo <仓库克隆地址>`。其他远端可以保留，工作流不会回退到它们。
+Pi 可直接加载 `skills/`，无需 npm。以下两种安装方式任选其一。
 
-用 `fj auth login` 登录，再用 `fj whoami --remote forgejo` 确认身份。为执行阶段指定允许创建 Worktree 的目录。
+从 GitHub 安装：
 
-在本包根目录运行：
+```sh
+pi install git:github.com/yuyayang02/brief-worflow
+```
+
+如果已经克隆了本仓库，也可以在仓库根目录运行：
 
 ```sh
 pi install "$PWD"
 ```
 
-在已有 Pi 会话中运行 `/reload`。也可将 `skills/` 下的所有目录一起复制到 Pi 的技能目录，保留同级结构。包内不再提供 Forgejo CLI。
+安装后，在已有 Pi 会话中运行 `/reload`。本地安装直接引用当前目录，修改 Skill 后再次运行 `/reload` 即可。
+
+## 配置目标仓库
+
+准备 Git 和 Forgejo CLI `fj`。在目标仓库中配置名为 `forgejo` 的 Git 远端，拉取和推送地址都应指向同一个 Forgejo 仓库。若尚未配置，运行 `git remote add forgejo <仓库克隆地址>`。其他远端可以保留，工作流不会回退到它们。
+
+用 `fj auth login` 登录，再用 `fj whoami --remote forgejo` 确认身份。为执行阶段指定允许创建 Worktree 的目录。
 
 ## 使用
 
