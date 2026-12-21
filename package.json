@@ -1,7 +1,7 @@
 {
-  "name": "brief",
+  "name": "brief-workflow",
   "version": "0.2.0",
-  "description": "Plan Forgejo issues, implement them in Git worktrees, review changes and open pull requests with Pi.",
+  "description": "An issue-driven engineering workflow for coding agents, from task definition to implementation and independent review.",
   "keywords": ["pi-package", "forgejo", "git-worktree", "brief"],
   "files": ["skills"],
   "pi": {
