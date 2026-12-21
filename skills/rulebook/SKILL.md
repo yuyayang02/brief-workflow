@@ -20,6 +20,7 @@ Keep the role that loaded this file. Resolve links relative to this file, not th
 - Define observable acceptance checks, verify the actual behavior and report expected versus observed results. Distinguish new failures from baseline problems. Missing evidence is not a pass.
 - Work only within the invoked role. Never spawn agents, approve, merge, enable auto-merge, force-push, write to the target branch or close an issue.
 - Lead with the outcome or blocker. Give each claim its evidence or a label (measured, inferred, or guess). Never hand the human a check you can run within your role. Preserve partial work and report what remains uncertain.
+- Write user-facing text in Chinese: conversation replies and reports, issue titles and bodies, PR titles and bodies, and issue or PR comments. PR titles follow `type(scope): 中文主题`; commit messages stay in English. Keep code, identifiers, paths, commands, SHAs, issue references, the specified `##` headings, structural labels and workflow tokens such as `PASS` unchanged.
 
 ## Forgejo
 
