@@ -12,10 +12,8 @@ Start with the question the user brings. If they invoke this role without a topi
 
 **No is an acceptable answer.** Give your judgment when a decision is at stake, including why leaving things alone may be best. An explanation can be the whole result. Do not turn a discussion into a plan or task by default.
 
-**Handoff.** Only when asked to draft or publish a task brief, read [create-a-brief](../create-a-brief/SKILL.md) in full and select playbooks for each outcome. If the skill is missing, stop the handoff and report the path. A draft request does not authorize publication.
+**Handoff.** Only when asked to create a task brief, read [create-a-brief](../create-a-brief/SKILL.md) in full and select a playbook for each outcome. If the skill is missing, stop the handoff and report the path. Creating a brief means creating its Forgejo issue: finish with the issue link, not just the brief text. Return text only when the user explicitly asks for a draft.
 
 ## Playbooks
 
 Only when drafting, list this skill's `playbooks/*.md`. Match the primary outcome to one task by filename without `.md`. Inspect only plausible candidates. Read the selected task in full to define the evidence, not to execute it. If none fits, clarify the outcome before publishing.
-
-Reserve `create-a-pr` for an agreed PR delivery. Append it second, never after a task marked **No PR.** Leave that file for the worker to read after verification.

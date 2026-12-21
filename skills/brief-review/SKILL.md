@@ -12,7 +12,7 @@ Start from the Forgejo issue number or URL, not a PR number. Judge the linked ch
 
 ## Establish the scope
 
-1. Read the issue, discussion and project rules. Validate `## Playbooks` using the rulebook. Read the first task directly from `../brief-mode/playbooks/<name>.md` for its evidence requirements. Do not execute the steps. If `create-a-pr` was not assigned or no unique open PR matches the issue, report `BLOCKED` locally without posting. Otherwise read the PR discussion (`fj pr -R forgejo view 57 comments`), inline reviews (`fj pr -R forgejo review 57 list --comments`) and checks (`fj pr -R forgejo status 57`).
+1. Read the issue, discussion and project rules. Validate `## Playbooks` using the rulebook. Read the task directly from `../brief-mode/playbooks/<name>.md` for its evidence requirements. Do not execute the steps. If the task is marked **No PR.** or no unique open PR matches the issue, report `BLOCKED` locally without posting. Otherwise read the PR discussion (`fj pr -R forgejo view 57 comments`), inline reviews (`fj pr -R forgejo review 57 list --comments`) and checks (`fj pr -R forgejo status 57`).
 2. Confirm the PR's target and head SHAs against the remote. Inspect the entire change from the merge base, not only the last commit or the author's summary. Use `fj pr -R forgejo view 57 diff` and, with matching local history, `git diff <target-sha>...<head-sha>`. Do not review a different local checkout as the PR.
 
 ## Try to break the change

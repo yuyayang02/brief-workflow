@@ -1,6 +1,6 @@
 ---
 name: create-a-brief
-description: Turn an agreed outcome into a self-contained brief and publish a Forgejo issue only when requested.
+description: Turn an agreed outcome into a self-contained brief and publish it as a Forgejo issue.
 disable-model-invocation: true
 ---
 
@@ -16,7 +16,7 @@ Open `## Goal` with what the user wants and why it matters.
 
 In `## Assignment`, name the base branch (`Target:`), prerequisites (`Blocked by:`, or `none`) and scope (`Scope:`). Give the exact slice or comparison arm and the artifact or findings to return. Point to repository-relative files, symbols and reproductions. Link evidence rather than pasting context. Keep private conversations, local paths and worker startup instructions out of the issue.
 
-In `## Playbooks`, copy the engineering partner's ordered list, one bare name per numbered item. The task comes first. Append `create-a-pr` only for an agreed PR delivery. If invoked without a selection, follow [the playbook selection rules](../brief-mode/SKILL.md#playbooks).
+In `## Playbooks`, list only the selected task's bare name without `.md`. If invoked without a selection, follow [the playbook selection rules](../brief-mode/SKILL.md#playbooks).
 
 In `## Mandate`, state what may change, what must stay true and when to stop for a decision.
 
@@ -28,4 +28,4 @@ When verifying or measuring commits, name each exact full SHA and its role. For 
 
 In `## Report`, ask for findings, checks, results and remaining risks, not delivery steps.
 
-For a draft, return the text and stop. Publish only on explicit request. Resolve open scope decisions, follow the [Forgejo rules](../rulebook/SKILL.md#forgejo) and check for duplicates across all states. Create issues in dependency order with `fj issue -R forgejo create`. If #42 needs #41, use `fj issue -R forgejo depend add 42 41`. Verify the issues and dependencies. Return links and identify which briefs are ready. Do not start execution.
+Creating a brief means creating its Forgejo issue. Resolve open scope decisions before publishing, follow the [Forgejo rules](../rulebook/SKILL.md#forgejo) and check for duplicates across all states. Create issues in dependency order with `fj issue -R forgejo create`. If #42 needs #41, use `fj issue -R forgejo depend add 42 41`. Verify the issues and dependencies and return their links, identifying which briefs are ready. Do not end after printing the brief text unless the user explicitly asked for a draft. If publication is blocked, report the blocker and return the draft text when useful. Do not start execution.

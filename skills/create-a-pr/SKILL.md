@@ -1,6 +1,12 @@
+---
+name: create-a-pr
+description: Deliver a verified task branch as a pull request on Forgejo.
+disable-model-invocation: true
+---
+
 # Create a PR
 
-Only when the brief lists `create-a-pr` second and the worker has verified the commits.
+The required delivery step for a task not marked **No PR.**, after the worker has verified the commits.
 
 Work from the task worktree against the brief's target. Keep unrelated work out. Check for prior delivery across all PR states before pushing. Reuse the matching open PR. Stop on a closed, merged or ambiguous match, an unexpected remote update or stale evidence.
 
