@@ -1,6 +1,10 @@
-# brief
+# brief-workflow
+
+这是我自用的 AI 编程工作流。
 
 用 Forgejo Issue 承载任务简报（Brief），在独立 Git Worktree 中实现，通过 PR 交付和审查。合并由人决定。三个工作流入口共享一份 `rulebook`，不需要扩展、后台进程或子 Agent。
+
+部分工程原则和 Playbook 参考并改编自 [cursor/plugins](https://github.com/cursor/plugins) 中的 [pstack](https://github.com/cursor/plugins/tree/main/pstack)。第三方许可声明见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 
 ## 工作流原则
 
