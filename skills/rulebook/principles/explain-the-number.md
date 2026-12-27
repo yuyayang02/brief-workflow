@@ -1,6 +1,6 @@
 # Explain the Number
 
-- **Write the decision before you run.** Name the result that would change it, and the noise floor. Stop when the run-to-run spread is larger than the effect.
+- **Know the decision before you run.** Identify what result could change it and the noise floor. Stop when the run-to-run spread is larger than the effect.
 - **Ask "why not double?"** Name the resource or code path that bounds the result, from a profile or counters taken during a run. A guess from reading the code is not a limiter.
 - **List what else the number could be measuring** (errors, skipped or cached work, code that never ran, an untuned side, noise, a piece too small to matter) and rule out each one with evidence.
 - **Keep the run count, the spread, and the limiter with the number.** Report the revisions, workload, environment, units, order and what one sample represents.
@@ -9,7 +9,7 @@ For an eval result, ask whether every run did the task, whether the gap holds ac
 
 ## Performance checklist
 
-Write the exact claim first. Read what the harness times, counts and ignores. Follow the brief's measurement protocol. When designing a comparison, use these controls:
+Check what the harness times, counts and ignores against the intended claim and agreed measurement protocol. When designing a comparison, use these controls:
 
 1. **Limiter.** Profile separately from reported runs. Inspect CPU, I/O, waits and the load generator. If the generator saturates first, you measured the generator.
 2. **Tuning.** Match production builds, flags, batching, pools, data, versions and cache state. An untuned side measures configuration, not the choice between implementations.

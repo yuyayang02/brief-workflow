@@ -1,3 +1,9 @@
+---
+name: playbook-authoring-a-skill
+description: Write or revise an agent skill and validate its triggers, references and behavior in the host.
+disable-model-invocation: true
+---
+
 # Authoring or modifying a skill
 
 **You own the skill's voice.** When in doubt, delete. Keep only prose that changes a decision. Tell it to do the thing and skip the reason. Explain only when the rule is confusing without one.
@@ -7,4 +13,4 @@
 3. Validate the skill. Check frontmatter for `name` and `description`, confirm directory and invocation conventions, and resolve every file reference and cross-skill link from its containing file. Check that the installed package includes the targets, not just the development checkout.
 4. For structural changes, exercise a matching request, a near miss and a missing prerequisite. Check what loads, what stays unloaded, what can be written and where execution stops. Skip structural tests for purely subjective edits.
 
-**Report:** what the skill now does, key design decisions, validation cases and results, and any invocation behavior not exercised.
+Distinguish static validation from behavior exercised in the host.

@@ -1,5 +1,5 @@
 # Encode Lessons in Structure
 
-If the lesson needs judgment and cannot be encoded, make the instruction more prominent and add an example of the failure mode.
+For a recurring mistake, first ask whether the step can disappear. If not, prefer a type, default or existing check that prevents the mistake without supervision.
 
-**Corollary:** If the fix is structural, only use the structural fix. The instruction is the symptom.
+Keep an instruction only when the decision needs judgment. Use an example if it clarifies the failure mode.

@@ -4,4 +4,4 @@ Get the data shape right before writing logic. Define core types early, trace ev
 
 Before sharing state between actors, ask what happens if another actor modifies it concurrently. If the answer is not "nothing", isolate.
 
-Scaffold first. Whatever helps every later phase (CI, tests, shared types) goes first, after removing dead code in scope. Keep commits small and single-purpose.
+Prioritize foundations that unblock known consumers. Do not build scaffolding for hypothetical needs.

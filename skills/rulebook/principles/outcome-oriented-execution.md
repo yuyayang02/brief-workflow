@@ -1,15 +1,5 @@
 # Outcome-Oriented Execution
 
-Optimize for the intended, verifiable end state rather than preserving smooth intermediate states.
+For planned rewrites and migrations, avoid temporary compatibility layers that serve no consumer beyond an intermediate edit.
 
-**Why:** Keeping every intermediate step fully stable often creates temporary compatibility code that becomes long-lived debt. Converge on the target architecture and prove correctness at explicit verification boundaries.
-
-**Core rule:**
-- Prioritize end-state integrity over transitional stability
-- Intermediate breakage is acceptable only when planned, scoped and reversible within an authorized local phase
-
-**Guardrails:**
-- Use this for planned rewrites and migrations with explicit phase boundaries
-- Declare where temporary breakage is acceptable and what check ends that phase
-- Keep high-signal checks for actively touched areas while migrating
-- Require full static and runtime verification at plan completion. Never publish a broken intermediate state as the requested result.
+Allow temporary breakage only within a scoped, authorized and reversible local phase with a clear end check. Keep focused checks running during the transition. Verify the resulting system statically and at runtime before delivery. Never publish a broken intermediate state as the result.

@@ -4,4 +4,4 @@ Order work as small units that each end in a state you can check, and do not adv
 
 In a sweep, migration, or run of similar edits, each unit is a bracket: known-good state, one change, run the check, proceed. Run the per-unit check even when a tool does the edits.
 
-Deliver in the order that proves the work: the failing test first, then the fix. The subtraction before the reshape. The baseline before the treatment. A failing reproduction must fail for the predicted reason. Preserve that evidence even when the project requires every commit to pass or the brief calls for no commits.
+Deliver in the order that proves the work: the failing test first, then the fix. The subtraction before the reshape. The baseline before the treatment. A failing reproduction must fail for the predicted reason. Preserve the evidence independently of commit boundaries.

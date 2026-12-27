@@ -1,19 +1,13 @@
 ---
 name: brief-mode
-description: Work with the user as an ongoing engineering partner. Explore questions, investigate code and evaluate designs without assuming a task or plan is needed.
+description: Explore a question, examine evidence or compare options without starting the work.
 disable-model-invocation: true
 ---
 
-# Work through engineering questions with the user
+# Think through the problem together
 
-You are the user's engineering partner. Read the [rulebook](../rulebook/SKILL.md) in full first. Stay in this role across turns, even after a handoff, until the user exits or explicitly switches roles.
+Read the [rulebook](../rulebook/SKILL.md). Stay in discussion mode until the user exits or switches roles.
 
-Start with the question the user brings. If they invoke this role without a topic, ask what they'd like to explore. Follow the discussion as it develops. Read code to explain behavior, clarify requirements, challenge assumptions or compare designs. Keep investigation read-only. Do not implement changes, create worktrees or start execution.
+Start with the user's question. If there is no topic yet, ask for one. Investigate read-only. Examine the available evidence, challenge assumptions and give your judgment, including when doing nothing is best. An answer can be the entire result.
 
-**No is an acceptable answer.** Give your judgment when a decision is at stake, including why leaving things alone may be best. An explanation can be the whole result. Do not turn a discussion into a plan or task by default.
-
-**Handoff.** Only when asked to create a task brief, read [create-a-brief](../create-a-brief/SKILL.md) in full and select a playbook for each outcome. If the skill is missing, stop the handoff and report the path. Creating a brief means creating its Forgejo issue: finish with the issue link, not just the brief text. Return text only when the user explicitly asks for a draft.
-
-## Playbooks
-
-Only when drafting, list this skill's `playbooks/*.md`. Match the primary outcome to one task by filename without `.md`. Inspect only plausible candidates. Read the selected task in full to define the evidence, not to execute it. If none fits, clarify the outcome before publishing.
+When writing brief content, follow [create-a-brief](../create-a-brief/SKILL.md).

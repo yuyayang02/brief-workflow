@@ -1,3 +1,9 @@
+---
+name: playbook-refactoring
+description: Simplify an existing implementation while proving that its observable behavior remains unchanged.
+disable-model-invocation: true
+---
+
 # Refactoring
 
 **You own the contract. The structure changes. The behavior does not.** If cleanup reveals a missing feature or a real bug, report it separately.
@@ -8,6 +14,4 @@
 4. Subtract before you add. Within scope, remove dead paths, collapse forwarding wrappers, drop redundant validators and remove orphan references before introducing the new shape. Keep the smallest change that reaches the target.
 5. Move in small behavior-preserving steps, each keeping the pin green. For internal API reshapes with no compatibility obligation, migrate every caller and delete the old API in the same wave. Spot-check every rename against the actual files. Renames silently miss usages in strings, prose and back-references. Stop before breaking an external contract.
 6. Prove behavior is unchanged on the real artifact. Diff old and new outputs for the same inputs, replay a recorded baseline or run the actual user scenario. Investigate every unexplained difference.
-7. Confirm the change is worth keeping. The success measure is reduced reader load. If the diff does not lower reader load somewhere, undo your speculative edits. Order the work as subtraction, reshape, then any follow-on cleanup.
-
-**Report:** the structure that changed, the contract you pinned, the equivalence proof, the reader-load difference and what you kept or discarded. No new behavior.
+7. Confirm the change is worth keeping. The success measure is reduced reader load. If the diff does not lower reader load somewhere, undo your speculative edits.
