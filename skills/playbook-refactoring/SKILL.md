@@ -1,7 +1,6 @@
 ---
 name: playbook-refactoring
-description: Simplify an existing implementation while proving that its observable behavior remains unchanged.
-disable-model-invocation: true
+description: Use when restructuring code without changing what callers observe, such as untangling branches, consolidating duplicate logic or moving responsibilities between modules.
 ---
 
 # Refactoring

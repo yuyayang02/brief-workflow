@@ -1,7 +1,6 @@
 ---
 name: playbook-visual-parity
-description: Verify pixel-exact parity during a visual migration with a stable baseline and reproducible image diffs.
-disable-model-invocation: true
+description: Use when a UI migration or component replacement must preserve the original appearance pixel for pixel across visual states.
 ---
 
 # Visual parity

@@ -1,7 +1,6 @@
 ---
 name: playbook-prototype
-description: Explore a design or behavior decision with lightweight, disposable prototypes rather than production changes.
-disable-model-invocation: true
+description: Use when a design or feasibility question calls for a disposable prototype, whether to try one idea or compare alternatives before committing to an implementation.
 ---
 
 # Prototype

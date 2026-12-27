@@ -1,7 +1,6 @@
 ---
 name: playbook-bug-fix
-description: Reproduce a defect, isolate the first wrong decision and verify the fix against the original failure.
-disable-model-invocation: true
+description: Use when fixing a crash, incorrect result or regression to restore expected behavior rather than introduce a new capability.
 ---
 
 # Bug fix

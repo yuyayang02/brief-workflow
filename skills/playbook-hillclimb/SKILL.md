@@ -1,7 +1,6 @@
 ---
 name: playbook-hillclimb
-description: Iteratively improve one measurable outcome against a target using controlled changes and a stable baseline.
-disable-model-invocation: true
+description: Use when the goal is to improve a metric over successive experiments toward a target or within a budget, rather than fix a single bottleneck.
 ---
 
 # Hillclimb

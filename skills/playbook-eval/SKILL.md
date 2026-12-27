@@ -1,7 +1,6 @@
 ---
 name: playbook-eval
-description: Compare changes to model or agent behavior with matched controls, blinded outputs and explicit decision criteria.
-disable-model-invocation: true
+description: Use when designing a controlled evaluation or analyzing matched runs to determine whether a prompt or skill change improves agent behavior or causes regressions on the same tasks and model.
 ---
 
 # Eval

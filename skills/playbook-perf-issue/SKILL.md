@@ -1,7 +1,6 @@
 ---
 name: playbook-perf-issue
-description: Diagnose and fix a specific performance problem using realistic workloads, traces and comparable measurements.
-disable-model-invocation: true
+description: Use when the goal is to fix a specific performance problem, such as slow startup, stalls under load or excessive resource use.
 ---
 
 # Perf issue

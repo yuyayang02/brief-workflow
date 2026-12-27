@@ -1,7 +1,6 @@
 ---
 name: playbook-feature
-description: Design and implement a behavior change across existing components while preserving unaffected contracts.
-disable-model-invocation: true
+description: Use when adding a capability or intentionally changing how an existing one works, including when the user asks to implement an idea discussed earlier without restating it.
 ---
 
 # Feature

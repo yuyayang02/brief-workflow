@@ -1,7 +1,6 @@
 ---
 name: playbook-authoring-a-skill
-description: Write or revise an agent skill and validate its triggers, references and behavior in the host.
-disable-model-invocation: true
+description: Use when creating or revising an agent skill, especially one that gets overlooked, triggers too often or gives the wrong guidance.
 ---
 
 # Authoring or modifying a skill

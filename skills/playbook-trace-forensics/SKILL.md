@@ -1,7 +1,6 @@
 ---
 name: playbook-trace-forensics
-description: Analyze an existing trace, profile or heap capture without rerunning the workload or altering the source artifact.
-disable-model-invocation: true
+description: Use when diagnosing stalls or resource use from an existing trace, CPU profile, heap snapshot or thread dump, or comparing captures to explain what changed between runs.
 ---
 
 # Trace forensics

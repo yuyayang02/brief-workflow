@@ -1,7 +1,6 @@
 ---
 name: playbook-runtime-forensics
-description: Diagnose a live process by capturing and testing runtime signals in an authorized reproduction environment.
-disable-model-invocation: true
+description: Use when diagnosing a hang, CPU spike, memory leak or rendering glitch requires fresh evidence from a running process.
 ---
 
 # Runtime forensics

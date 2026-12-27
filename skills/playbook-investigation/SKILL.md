@@ -1,7 +1,6 @@
 ---
 name: playbook-investigation
-description: Answer an engineering question or compare options using read-only evidence from code, configuration and history.
-disable-model-invocation: true
+description: Use when a read-only investigation of code, configuration or history can explain current behavior, uncover the reasons for a past decision, assess caller impact or inform a choice between approaches.
 ---
 
 # Investigation
