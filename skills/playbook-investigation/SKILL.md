@@ -1,6 +1,6 @@
 ---
 name: playbook-investigation
-description: Use when a read-only investigation of code, configuration or history can explain current behavior, uncover the reasons for a past decision, assess caller impact or inform a choice between approaches.
+description: Use when investigating a specific question about existing code, configuration or history, such as explaining observed behavior, tracing a past decision or determining the impact of a proposed change.
 ---
 
 # Investigation
