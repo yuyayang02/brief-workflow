@@ -34,6 +34,8 @@ rm -r ~/.agents/skills/brief-workflow
 | [create-a-brief](skills/create-a-brief/SKILL.md) | 将讨论结论整理成无需原始对话也能理解的任务简报。 |
 | [brief-work](skills/brief-work/SKILL.md) | 执行委托并验证结果。 |
 | [brief-review](skills/brief-review/SKILL.md) | 对照目标和约束审查成果，检验假设与证据。 |
+| [audit-simplify](skills/audit-simplify/SKILL.md) | 手动调用，提出不改变现有行为的代码简化和改进建议。 |
+| [audit-improve](skills/audit-improve/SKILL.md) | 手动调用，提出改变现有行为的改进建议，避免功能回退或大幅改变用户的使用习惯。 |
 | [git-worktree](skills/git-worktree/SKILL.md) | 创建或复用独立的 Git 工作区。 |
 | [create-a-pr](skills/create-a-pr/SKILL.md) | 使用 GitHub CLI 创建或更新 PR。 |
 | [rulebook](skills/rulebook/SKILL.md) | 提供共享工程原则和协作规范。 |
